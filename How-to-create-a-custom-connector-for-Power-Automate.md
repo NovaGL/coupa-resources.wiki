@@ -43,7 +43,7 @@ Copy the following information from the Coupa OAuth client page
 | Authorization URL| https://instance.coupahost.com/oauth2/authorizations/new|
 | Token URL|  https://instance.coupahost.com/oauth2/token|
 | Refresh URL|  https://instance.coupahost.com/oauth2/token|
-| Scope | Oidc Scopes without commas|
+| Scope | Oidc Scopes without commas e.g  core.common.read core.contracts.read|
 
 ### Definition
 The definition screen is broken down into four main sections and two areas.
