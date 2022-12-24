@@ -1,1 +1,5 @@
-Welcome to the coupa-resources wiki!
+Use this wiki to help you on your journey with Coupa and learning how to best use the Coupa Open API
+.
+***
+
+### [Custom Connector for Power Automate](https://github.com/NovaGL/coupa-resources/wiki/How-to-create-a-custom-connector-for-Power-Automate)
