@@ -1,5 +1,3 @@
-# How to create a custom connector for Power Automate
-
 The following tutorial will explain how to connect to Coupa using a custom connector in Power Automate.
 
 ## Coupa
