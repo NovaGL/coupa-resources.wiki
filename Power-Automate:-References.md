@@ -3,7 +3,7 @@ There may be times when building your actions that you are finding you are repea
 This is where references come in.
 An example of this is adding an attachment.  
 
-You could add the attachment in multiple areas for example a Purchase order header or a Purchase Prder comment.
+You could add the attachment in multiple areas for example a Purchase order header or a Purchase Order comment.
 
 ### Add Attachment (URL) to a Purchase Order
 
