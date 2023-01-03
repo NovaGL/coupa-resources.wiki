@@ -5,10 +5,13 @@ The following tutorial will explain how to connect to Coupa using a custom conne
 Login to your Coupa instance with an administrator\integration administrator account
 -	Click Setup > OAuth2/OpenID Connect Clients
 -	Create Client 
--	Grant Type: Client Credentials
+-	Grant Type: Authorization Credentials
 -	Name: A descriptive name such as “Power Automate Connector”
 -	Redirect URIs: https://global.consent.azure-apim.net/redirect
 -	Select relevant scope such as core.common.read
+
+![image](https://user-images.githubusercontent.com/16315601/210454854-183ea220-dcc5-4aa2-8846-f56c648c73c8.png)
+
 
 ## Power Automate
 
@@ -44,6 +47,9 @@ Copy the following information from the Coupa OAuth client page
 | Token URL|  https://instance.coupahost.com/oauth2/token|
 | Refresh URL|  https://instance.coupahost.com/oauth2/token|
 | Scope | Oidc Scopes without commas e.g  core.common.read core.contracts.read|
+
+![image](https://user-images.githubusercontent.com/16315601/210454826-ef6408d0-0e66-4a12-a8c4-f80adb4a5a66.png)
+
 
 ### Definition
 The definition screen is broken down into four main sections and two areas.
